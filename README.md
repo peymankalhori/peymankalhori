@@ -1,5 +1,5 @@
 # 💫 About Me:
-A programmer who will never stop being curious and growing.<br><br><br><br>autorenew<br><br>thumb_up<br><br>thumb_down<br>
+A programmer who will never stop being curious and growing.<br><br><br>
 
 
 ## 🌐 Socials:
